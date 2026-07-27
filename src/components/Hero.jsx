@@ -1,4 +1,5 @@
 import { CTAButton } from './Brand'
+import { asset } from '../lib/asset'
 
 export default function Hero() {
   return (
@@ -62,7 +63,7 @@ export default function Hero() {
             <div className="absolute -inset-3 -z-10 rounded-[2rem] bg-gradient-to-tr from-abyssal-cyan/40 via-transparent to-sun-500/40 blur-2xl" />
             <div className="relative overflow-hidden rounded-[1.75rem] border border-white/15 shadow-[0_40px_120px_-30px_rgba(57,180,230,0.55)]">
               <img
-                src="/img/hero-portrait.png"
+                src={asset('/img/hero-portrait.png')}
                 alt="The Whale Shark — armored quant superhero standing over a breaching whale shark at sunset"
                 className="h-full w-full object-cover"
                 width="600"

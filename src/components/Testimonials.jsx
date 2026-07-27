@@ -1,4 +1,5 @@
 import Reveal from './Reveal'
+import { asset } from '../lib/asset'
 
 // Testimonial portraits are public-domain historical whalers (photos out of copyright,
 // sourced from Wikimedia Commons). Real people + real names, paired with obviously-absurd
@@ -105,7 +106,7 @@ export default function Testimonials() {
                 <div className="mt-6 flex items-center gap-3 border-t border-white/10 pt-5">
                   {t.img ? (
                     <img
-                      src={t.img}
+                      src={asset(t.img)}
                       alt={t.alt}
                       loading="lazy"
                       width="44"
